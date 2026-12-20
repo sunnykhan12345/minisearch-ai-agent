@@ -1,7 +1,7 @@
 export default function Header({ onLogoClick }) {
   return (
     <header className="w-full border-b border-light-outline-variant bg-light-surface">
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <div className="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
         <a
           href="#top"
           onClick={(e) => {
@@ -32,26 +32,9 @@ export default function Header({ onLogoClick }) {
           </span>
         </a>
 
-        <nav aria-label="Primary navigation" className="flex items-center gap-gutter-sm sm:gap-gutter-lg">
-          <a
-            href="#how-it-works"
-            className="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
-          >
-            How it works
-          </a>
-          <a
-            href="#agents"
-            className="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
-          >
-            Agents
-          </a>
-          <a
-            href="#about"
-            className="hidden sm:inline-block font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
-          >
-            About
-          </a>
-        </nav>
+        <span className="font-label text-label-sm text-light-on-surface-variant">
+          Simple AI Search
+        </span>
       </div>
     </header>
   );

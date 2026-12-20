@@ -1,16 +1,13 @@
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '';
 
 /**
- * Sends a text search query, category, and optional location ({ lat, lon } or { city })
- * to the Express /api/search endpoint.
+ * Sends a search query and category ('All' or 'Images') to the backend /api/search endpoint.
  */
-export async function searchQuery({ query, category = 'All', location = null, signal }) {
+export async function searchQuery({ query, category = 'All', signal }) {
   const response = await fetch(`${API_BASE_URL}/api/search`, {
     method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({ query, category, location }),
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, category }),
     signal,
   });
 

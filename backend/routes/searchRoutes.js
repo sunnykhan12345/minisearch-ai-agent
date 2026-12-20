@@ -5,23 +5,22 @@ const router = Router();
 
 /**
  * POST /api/search
- * Accepts { query, category, location } and routes through the Multi-Agent Orchestrator.
+ * Expects { query, category } where category is 'All' or 'Images'.
  */
 router.post('/search', async (req, res, next) => {
   try {
-    const { query, category = 'All', location = null } = req.body || {};
+    const { query, category = 'All' } = req.body || {};
     const cleanQuery = typeof query === 'string' ? query.trim() : '';
 
     if (!cleanQuery) {
       return res.status(400).json({
-        error: 'Please provide a non-empty search query.',
+        error: 'Please enter a search query.',
       });
     }
 
     const result = await runOrchestrator({
       query: cleanQuery,
       category,
-      location,
     });
 
     return res.json(result);

@@ -1,10 +1,10 @@
 import { TrendingUp } from 'lucide-react';
 
 const POPULAR_SUGGESTIONS = [
+  'What is Agentic AI?',
   'Explain CRISPR gene editing',
   'Eigenvalues & eigenvectors guide',
-  'Quiet study cafes near campus',
-  'Best budget laptops for CS majors',
+  'Best study tips for exams',
 ];
 
 /**
@@ -18,7 +18,7 @@ export default function SuggestionChips({ onSelectSuggestion }) {
     >
       <div className="flex items-center gap-gutter-xs text-light-on-surface-variant">
         <TrendingUp className="w-4 h-4 text-light-secondary" aria-hidden="true" />
-        <span className="font-label text-label-sm">Popular searches for students</span>
+        <span className="font-label text-label-sm">Popular searches</span>
       </div>
 
       <div className="flex flex-wrap items-center justify-center gap-gutter-sm">

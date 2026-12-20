@@ -1,15 +1,12 @@
-import { Compass, Image, PlayCircle, Newspaper, MapPin } from 'lucide-react';
+import { Compass, Image } from 'lucide-react';
 
 export const SEARCH_CATEGORIES = [
   { id: 'All', label: 'All', Icon: Compass },
   { id: 'Images', label: 'Images', Icon: Image },
-  { id: 'Videos', label: 'Videos', Icon: PlayCircle },
-  { id: 'News', label: 'News', Icon: Newspaper },
-  { id: 'Places', label: 'Places', Icon: MapPin },
 ];
 
 /**
- * Filter chips for switching search categories (All, Images, Videos, News, Places).
+ * Simple category filter tabs: All (Web + AI Answer) and Images.
  */
 export default function CategoryChips({
   activeCategory,
